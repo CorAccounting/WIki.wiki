@@ -18,7 +18,7 @@ You will need the following
 > You will have to have access to the following boards
 > * EOY {Year} WFP
 > * GST Querying {Year} (Non GST period Admin)
-> * Client Prospect / Onboarding****
+> * Client Prospect / Onboarding
 * Google Keep Bullet Journal (For logging tasks for the coming week / day)
 
 
