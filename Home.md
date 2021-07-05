@@ -1,22 +1,43 @@
 # Welcome to CorAccounting!
 ## Overview
+This is a wiki to hold all of the SOP's(Standard Operation Process) in-order for each member within the 
+team to understand and fill their role appropriately.
+This wiki is encouraged to be used as a reference guide when undertaking tasks / jobs
+and improved upon by the ones who are completing the tasks / jobs.
+
+## Getting Started
+You will need the following
+* Xero Account
+> You will need to setup 2FA (2 Factor Authentication) to access xero
+* 2FA Account (Supported: Authy / Google Authenticator)
+* Organization provided Google Account
+* Organization provided MS outlook Account
+> This will be the main email for your interaction with the client.
+> This email will also be setup to **Forward** onto the **current end of year Trello board**.
+* Organization provided Trello account
+> You will 
+* Google Keep Bullet Journal (For logging tasks for the coming week / day)
 
 
-`.`
-`+-- _config.yml`
-`+-- _drafts`
-`|   +-- begin-with-the-crazy-ideas.textile`
-`|   +-- on-simplicity-in-technology.markdown`
-`+-- _includes`
-`|   +-- footer.html`
-`|   +-- header.html`
-`+-- _layouts`
-`|   +-- default.html`
-`|   +-- post.html`
-`+-- _posts`
-`|   +-- 2007-10-29-why-every-programmer-should-play-nethack.textile`
-`|   +-- 2009-04-26-barcamp-boston-4-roundup.textile`
-`+-- _data`
-`|   +-- members.yml`
-`+-- _site`
-`+-- index.html`
+
+***
+
+
+```
+project
+│   README.md
+│   file001.txt    
+│
+└───folder1
+│   │   file011.txt
+│   │   file012.txt
+│   │
+│   └───subfolder1
+│       │   file111.txt
+│       │   file112.txt
+│       │   ...
+│   
+└───folder2
+    │   file021.txt
+    │   file022.txt
+```
