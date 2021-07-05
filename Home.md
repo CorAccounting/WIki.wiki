@@ -15,7 +15,10 @@ You will need the following
 > This will be the main email for your interaction with the client.
 > This email will also be setup to **Forward** onto the **current end of year Trello board**.
 * Organization provided Trello account
-> You will 
+> You will have to have access to the following boards
+> * EOY {Year} WFP
+> * GST Querying {Year} (Non GST period Admin)
+> * Client Prospect / Onboarding****
 * Google Keep Bullet Journal (For logging tasks for the coming week / day)
 
 
